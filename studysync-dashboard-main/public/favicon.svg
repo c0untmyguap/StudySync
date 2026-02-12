@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="8" fill="#0ea5a4" />
+  <g transform="translate(8,8)">
+    <!-- Simple open book icon -->
+    <path d="M4 10c0-1.1.9-2 2-2h6c1.1 0 2 .9 2 2v28c0 .6-.4 1-1 1-.2 0-.4 0-.6-.1L10 36l-3.4 2.9c-.5.4-1.2.3-1.6-.2-.1-.1-.2-.3-.2-.5V10z" fill="#fff"/>
+    <path d="M30 10c0-1.1-.9-2-2-2h-6c-1.1 0-2 .9-2 2v28c0 .6.4 1 1 1 .2 0 .4 0 .6-.1L26 36l3.4 2.9c.5.4 1.2.3 1.6-.2.1-.1.2-.3.2-.5V10z" fill="#fff" transform="translate(0,0)"/>
+    <path d="M12 12c3 0 5 2 8 2s5-2 8-2v20c-3 0-5 2-8 2s-5-2-8-2V12z" fill="#0ea5a4" opacity="0.15"/>
+    <!-- Spine line -->
+    <rect x="20" y="12" width="2" height="20" rx="1" fill="#e6f6f6" opacity="0.6"/>
+  </g>
+</svg>
